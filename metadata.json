@@ -1,0 +1,7 @@
+{
+  "name": "FoodTrace - Organic Traceability",
+  "description": "A blockchain-powered farm-to-table traceability system with AI certificate verification.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
